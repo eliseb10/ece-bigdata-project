@@ -1,0 +1,20 @@
+[project]
+name = "ece-bigdata-project"
+version = "0.1.0"
+description = "Dataset generator with uv"
+readme = "README.md"
+authors = [
+    { name = "bonnu", email = "bonnu@adaltas.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "faker>=40.37.0",
+]
+
+[project.scripts]
+dataset-users = "ece_bigdata_project.dataset_users:main"
+dataset-orders = "ece_bigdata_project.dataset_orders:main"
+
+[build-system]
+requires = ["uv_build>=0.12.5,<0.13.0"]
+build-backend = "uv_build"
